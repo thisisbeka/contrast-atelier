@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Contrast Atelier</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#ffe6ca" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#ee5833" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#882a19" letter-spacing="3">COLOR  /  WCAG 2.2</text>
+<text x="51" y="157" font-size="69" font-weight="700" fill="#882a19" letter-spacing="-2">Contrast Atelier</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#882a19" letter-spacing="2">WEB</text>
+<g transform="translate(752 0)"><circle cx="186" cy="130" r="99" fill="#ee5833" opacity="1"/><circle cx="279" cy="130" r="99" fill="#882a19" opacity="1"/><text x="145" y="171" font-size="127" font-weight="400" fill="#ffe6ca" font-family="Georgia,serif">Aa</text></g>
+</g></svg>

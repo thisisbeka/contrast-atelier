@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contrast Atelier · Контраст текста</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="colors.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1><i></i> Contrast Atelier</h1><a href="#guide">Как читать оценку ↓</a></header>
+    <div class="studio">
+      <article id="preview">
+        <div class="issue"><span>ФОРМА &nbsp; / &nbsp; Nº 08</span><span>ТИПОГРАФИКА</span></div>
+        <div class="art" aria-hidden="true">Аа</div>
+        <div><h2>Пауза между строк</h2>
+        <p>Расстояние между буквами задаёт ритм. Свободное поле вокруг текста даёт глазу место для отдыха.</p></div>
+        <div class="issue"><span>ЖУРНАЛ О ДИЗАЙНЕ</span><span>0123456789</span></div>
+      </article>
+      <section class="panel" aria-label="Настройка пары">
+        <div class="result"><div>Контраст <strong id="ratio" role="status"></strong></div><button id="save">Скачать CSS ↓</button></div>
+        <div class="pair">
+          <label>Текст<span><input type="color" id="ink" aria-label="Цвет текста"><input id="inkHex" size="7" maxlength="7" spellcheck="false" aria-label="HEX текста"></span></label>
+          <button id="swap" title="Поменять цвета местами" aria-label="Поменять цвета местами">⇄</button>
+          <label>Фон<span><input type="color" id="paper" aria-label="Цвет фона"><input id="paperHex" size="7" maxlength="7" spellcheck="false" aria-label="HEX фона"></span></label>
+        </div>
+        <div role="alert" id="error"></div>
+        <table>
+          <thead><tr><th>Текст</th><th>AA</th><th>AAA</th></tr></thead>
+          <tbody><tr><th>Обычный</th><td data-target="4.5"></td><td data-target="7"></td></tr>
+          <tr><th>Крупный</th><td data-target="3"></td><td data-target="4.5"></td></tr></tbody>
+        </table>
+        <div class="tune"><label>Цель <select id="target"><option value="3">3 ∶ 1</option><option value="4.5" selected>4,5 ∶ 1</option><option value="7">7 ∶ 1</option></select></label><button id="fix"></button></div>
+        <div class="presets"><h2>Палитры</h2><div id="palettes"></div></div>
+      </section>
+    </div>
+    <footer id="guide">
+      <h2>Как читать оценку</h2>
+      <p>Для обычного текста AA требует 4,5 ∶ 1, AAA — 7 ∶ 1. Для крупного достаточно 3 ∶ 1 и 4,5 ∶ 1 соответственно. Крупный текст начинается с 18 pt (24 px) или 14 pt (≈18,67 px) для полужирного начертания.</p>
+      <p>Расчёт для непрозрачных цветов sRGB. Порог проверяется до округления. При подборе меняется только цвет текста. <a href="https://www.w3.org/TR/WCAG22/#contrast-minimum">WCAG 2.2 →</a></p>
+    </footer>
+  </main>
+</body>
+</html>

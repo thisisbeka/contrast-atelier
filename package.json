@@ -1,0 +1,12 @@
+{
+  "name": "contrast-atelier",
+  "version": "1.0.0",
+  "description": "Проверка контраста WCAG, подбор цвета текста и экспорт CSS.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Beka (https://github.com/thisisbeka)",
+  "engines": {
+    "node": ">=20"
+  }
+}
